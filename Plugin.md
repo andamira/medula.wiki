@@ -1,4 +1,4 @@
-# Plugin for the extended functionality
+# Plugin for extended functionality
 
 Custom post types & shortcodes shouldn't be part of the theme. Osea makes this easy by providing a plugin template in `lib/plugin`.
 

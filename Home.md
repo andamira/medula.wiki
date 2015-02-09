@@ -1,2 +1,2 @@
 
-[Médula](Medula) : Starter plugin for the extended functionality
+[Médula](Medula) : How to use the embedded starter plugin to manages all the extended functionality

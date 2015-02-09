@@ -1,4 +1,2 @@
 
-[TODO](TODO)
-
-[Make a plugin for the extended functionality](Plugin)
+[Médula](Medula) : Starter plugin for the extended functionality

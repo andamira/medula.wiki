@@ -26,3 +26,15 @@ Read the [WordPress Guidelines](https://make.wordpress.org/themes/guidelines/gui
     1. Edit the header of the plugin file "medula/my-plugin.php" with the correct data.
 
 1. Move the folder to the wp-content/plugins/ folder in WordPress, and activate it from the Dashboard.
+
+## Path Warning
+
+While Médula is embedded in Ósea you must load your assets like this, for example:
+```
+wp_register_script( 'leaflet', get_template_directory_uri() . '/medula/js/my-script.js' );
+```
+
+But when you put it in the WordPress plugins folder, you must access your assets like this:
+```
+wp_register_script( 'leaflet', plugins_url( 'js/my-script.js', __FILE__ ) );
+```

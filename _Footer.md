@@ -1,1 +1,1 @@
-![logo](https://raw.githubusercontent.com/andamira/medula/master/src/img/favicon.png) - [repo](https://github.com/andamira/medula) | [wiki](https://github.com/andamira/medula/wiki) | [demo](http://medula.demo.andamira.net)
+![logo](https://raw.githubusercontent.com/andamira/medula/master/src/img/favicon.png)&nbsp;&nbsp;&nbsp;[repo](https://github.com/andamira/medula) | [wiki](https://github.com/andamira/medula/wiki) | [demo](http://medula.demo.andamira.net)

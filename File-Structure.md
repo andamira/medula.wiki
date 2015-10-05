@@ -1,10 +1,11 @@
-- [./](https://github.com/andamira/medula/wiki/File-Structure#-root-folder)
-- [theme/](https://github.com/andamira/medula/wiki/File-Structure#theme-folder)
-- [src/](https://github.com/andamira/medula/wiki/File-Structure#src-folder)
+- [/](https://github.com/andamira/medula/wiki/File-Structure#-root-folder)
+- [/theme/](https://github.com/andamira/medula/wiki/File-Structure#theme-folder)
+    - [/theme/lib](https://github.com/andamira/medula/wiki/File-Structure#theme-lib-folder)
+- [/src/](https://github.com/andamira/medula/wiki/File-Structure#src-folder)
 
 ***
 
-## `./` root folder
+## `/` root folder
 ```
 ├─ theme/          Is the WordPress theme folder
 ├─ src/            Contains the unprocessed source files: stylesheets, javascript, images, and fonts
@@ -26,22 +27,24 @@
 ├─ LICENSE.md      license file in Markdown text format
 ```
 
-## `theme/` folder
+## `/theme/` folder
 ```
-├─ theme/
-├─ 
-├─ 
-├─ 
+├─ css/            Processed stylesheets
+├─ img/            Processed images
+├─ js/             Processed javascript
+├─ fonts/          Included fonts
 ├─ 
 ├─ 
 ```
 
 ## `src/` folder
 ```
-├─ img/
-├─ 
-├─ 
-├─ 
-├─ 
-├─ 
+├─ fonts/          The webfonts you can load from /src/sass/modules/_typography.scss
+│
+├─ img/            All the theme images.
+│
+├─ js/
+│  └─ main.js      Main javascript file
+│
+├─ sass/         
 ```

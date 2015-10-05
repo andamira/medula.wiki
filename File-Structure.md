@@ -27,7 +27,7 @@
 ├─ LICENSE.md      license file in Markdown text format
 ```
 
-## `/theme/` folder
+## `theme/` folder
 ```
 ├─ css/            Processed stylesheets
 ├─ img/            Processed images

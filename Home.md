@@ -6,3 +6,5 @@
 [Favicons](Favicons)
 
 [Theme functionality includes](Theme_Functionality)
+
+[File Structure](File-Structure)

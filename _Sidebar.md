@@ -1,0 +1,3 @@
+- [./](https://github.com/andamira/medula/wiki/File-Structure#-root-folder)
+- [theme/](https://github.com/andamira/medula/wiki/File-Structure#-theme-folder)
+- [src/](https://github.com/andamira/medula/wiki/File-Structure#-src-folder)

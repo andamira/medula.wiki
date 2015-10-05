@@ -1,7 +1,7 @@
 - [/](https://github.com/andamira/medula/wiki/File-Structure#-root-folder)
-- [/theme/](https://github.com/andamira/medula/wiki/File-Structure#theme-folder)
-    - [/theme/lib](https://github.com/andamira/medula/wiki/File-Structure#theme-lib-folder)
-- [/src/](https://github.com/andamira/medula/wiki/File-Structure#src-folder)
+- [theme/](https://github.com/andamira/medula/wiki/File-Structure#theme-folder)
+    - [lib/](https://github.com/andamira/medula/wiki/File-Structure#theme-lib-folder)
+- [src/](https://github.com/andamira/medula/wiki/File-Structure#src-folder)
 
 ***
 

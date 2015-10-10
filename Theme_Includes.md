@@ -1,5 +1,5 @@
 ### Core Functions & Libraries
-- `lib/osea.php`
+- `lib/medula.php`
 
 ### Admin Area Customization
 - `lib/admin.php`

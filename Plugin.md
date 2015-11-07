@@ -10,7 +10,7 @@ Setup:
 
     1. Rename the plugin file and folder to the new name. e.g.:
         ```
-        $ mv plugin/plugin.php Plugin/myplugin.php
+        $ mv plugin/plugin.php plugin/myplugin.php
         $ mv plugin myplugin
         ```
     1. Update the header of the plugin file (e.g.`/myplugin/myplugin.php` with your custom data.

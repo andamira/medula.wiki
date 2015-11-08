@@ -1,8 +1,8 @@
-# Médula-P
+# Medula-P
 
-**Médula-P is a minimal starter plugin framework,** and companion for Médula-T (Starter Theme)
+**Medula-P is a minimal starter plugin framework,** and companion for Medula Starter Theme
 
-Custom post types & shortcodes, analytics code, extended functionality... shouldn't be part of the theme. Médula makes this easy by providing a simple starter plugin template in /plugin/.
+Custom post types & shortcodes, analytics code, extended functionality... shouldn't be part of the theme. Medula makes this easy by providing a simple starter plugin template in /plugin/.
 
 Read the [WordPress Guidelines](https://make.wordpress.org/themes/guidelines/guidelines-plugin-territory/) for plugin development.
 

@@ -7,14 +7,16 @@ The file structure has been designed to be regular, simmetric, quick to navigate
 
 ### Summary
 
-* The `theme/` directory holds the templates. The theme functionality resides under `theme/lib/`. 
+* The `theme/` directory holds the templates.
+* The `theme/lib/` directory holds the theme functionality. 
 * The `src/` directory holds the pre-processed assets like styling (`src/sass/`), images, fonts and javascript.
 * The `plugin/` directory holds the (optional) plugin functionality.
 
-### Notes
+### Conventions
 
-1. Most directories under `theme/` have a `main.php` file that handles the loading of the rest of the files, at that level. The same happens with most directories under `src/sass/` which have a `main.scss` file.
+1. Most directories under `theme/` have a `main.php` file that handles the loading of the rest of the files, at that level. The same happens under `src/sass/` with the `_main.scss` files.
 1. `vendor` is used multiple times and refers to third party assets, styling or functionality.
+1. The use of `(#)` in comments indicates something that is commented by default.
 
 ---
 

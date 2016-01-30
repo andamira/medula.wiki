@@ -1,9 +1,9 @@
-## Design
+## Design Choices
 
-The file structure has been designed to be regular, simmetric, quick to navigate and easy to remember, by:
+The file structure has been designed to be regular, simmetric, quick to navigate and easy to remember. Using:
 
-* choosing brief, meaningful filenames, starting with a unique letter, to benefit from tab completion.
-* regularizing the directory structure and filenames between the main zones: theme functionality, theme styling, and plugin functionality. 
+* a simmetric directory structure inside the main trees: theme functionality, theme styling, and plugin functionality.
+* brief, meaningful and recognizable filenames, starting with a unique letter when possible, allowing quick tab completion.
 
 ### Summary
 
@@ -11,6 +11,21 @@ The file structure has been designed to be regular, simmetric, quick to navigate
 * The `theme/lib/` directory holds the theme functionality. 
 * The `src/` directory holds the pre-processed assets like styling (`src/sass/`), images, fonts and javascript.
 * The `plugin/` directory holds the (optional) plugin functionality.
+
+```
+theme                 The Starter Theme 
+    lib                   functionality library
+    res                   processed resources
+
+plugin                The Starter Plugin
+    lib                   functionality library
+
+src/                  Pre-processed Resources
+    fonts 
+    img   
+    js    
+    sass
+```
 
 ### Conventions
 
@@ -22,28 +37,28 @@ The file structure has been designed to be regular, simmetric, quick to navigate
 
 ## Directory Tree
 
-The entries marked with > are the most important to know about at first.
+In order remain simple enough, only the most important files and directories to know about are explained here.
 
 ### `/`
 ```
-> ├─ theme/          The WordPress theme folder
-> ├─ src/            Pre-processed resources: stylesheets, javascript, images, and fonts
-> ├─ plugin/         The WordPres plugin folder
-  │
-> ├─ gulpfile.js     Configuration file for Gulp, where you can handle third party libraries.
-  ├─ .jscsrc         Configuration file for JSCS (javascript code style linter) 
-  │
-> ├─ bower.json      Manifest file for bower.
-  ├─ vendor-dl/      Packages downloaded with Bower
-  ├─ .bowerrc        Configuration file for bower
-  │
-  ├─ node_modules/   Packages downloaded with npm
-  ├─ package.json    Metadata file for npm. Will download Gulp dependencies to node_modules/
-  │
-  ├─ .gitignore      Specifies files to be ignored by git
-  │
-  ├─ README.md       Readme file in Markdown 
-  ├─ LICENSE.md      License file in Markdown
+├─ theme/          WordPress theme
+├─ src/            Pre-processed resources
+├─ plugin/         WordPress optional plugin
+│
+├─ gulpfile.js     Configuration file for Gulp
+├─ .jscsrc
+│
+├─ bower.json      Manifest file for downloading packages with Bower
+├─ vendor-dl/      Packages downloaded with Bower (js libs, css...)
+├─ .bowerrc        
+│
+├─ package.json
+├─ node_modules/
+│
+├─ README.md
+├─ LICENSE.md
+│
+├─ .gitignore
 ```
 
 ### `theme/` (templates)
@@ -84,24 +99,37 @@ The entries marked with > are the most important to know about at first.
 ```
 ### `src/`
 ```
-├─ fonts/          The webfonts you can load from /src/sass/modules/_typography.scss
+├─ fonts/          Webfonts you can load from /src/sass/modules/_typography.scss
 │
 ├─ img/            All the theme images.
 │
 ├─ js/
 │  └─ main.js      Main javascript file
 │
-├─ sass/         
+├─ sass/           
 ```
 
 ### `plugin/`
 ```
-├─ plugin.php          The webfonts you can load from /src/sass/modules/_typography.scss
+├─ plugin.php                   .
 │
-├─ img/            All the theme images.
+├─ lib/
+│  ├─ analytics.php             Configure analytics tools
+│  ├─ compression-caching.php
+│  ├─ custom-post-tax.php
+│  ├─ metaboxes.php
+│  ├─ opengraph.php
+│  ├─ options-page.php
+|  ├─ shortcodes.php            Define your own shortcodes
+│  ├─ utility.php
+│  │
+│  └─ vendor/
+│     └─ main.php
+├─ res/
 │
-├─ js/
-│  └─ main.js      Main javascript file
+├─ uninstall.php
+├─ index.php
 │
-├─ sass/         
+├─ README.txt                   The README file for the plugin
+├─ LICENSE.txt         
 ```

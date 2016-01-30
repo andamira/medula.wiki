@@ -1,10 +1,17 @@
 
-[Sass](Sass)
+## Index
 
-[Plugin](Plugin) : How to use the embedded starter plugin to manages all the extended functionality
+### Overview
 
-[Favicons](Favicons)
+* [File Structure](File-Structure)
+* [Build Tools](Build-Tools)
 
-[Theme functionality includes](Theme_Functionality)
+### ...
 
-[File Structure](File-Structure)
+* [Sass](Sass)
+* [Favicons](Favicons) (update)
+
+### Extra Functionality
+
+* [Optional Plugin](Plugin)
+* Using vendor libraries: gulpfile.js & bower

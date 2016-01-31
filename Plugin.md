@@ -17,7 +17,7 @@ Custom post types & shortcodes, analytics code, extended functionality in genera
     - Update the header of the plugin file (e.g.`/myplugin/myplugin.php`) with your custom data.
 1. In `plugin/lib/main.php` uncomment the lines that activate the functionality you desire.
 1. Edit any of the library files to customize or create the functionality you need. You can follow the instructions at the header of each file.
-1. Once you are ready, deploy the plugin directory into the `wp-content/plugins/` directory inside your WordPress installation, and activate it from the Dashboard.
+1. Once you are ready, deploy the plugin directory to your WordPress installation, under `wp-content/plugins/`, and activate it from the Dashboard.
 
 ## More
 
